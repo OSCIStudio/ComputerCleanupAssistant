@@ -96,4 +96,4 @@ A：由于独立开发的单文件 `.exe` 涉及修改系统注册表以自定�
 ## 📄 版权声明
 
 © 2026 OSCI Studio 版权所有  
-theozheng.cn
+osci.team
