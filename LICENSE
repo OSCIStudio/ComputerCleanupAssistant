@@ -1,24 +1,83 @@
-This is free and unencumbered software released into the public domain.
+# Personal Use, Modification and No Redistribution License (PUMNR)
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Copyright (c) 2026 OSCI Studio
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+All rights reserved.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+## 1. Grant of License
 
-For more information, please refer to <https://unlicense.org>
+The copyright holder grants each individual a limited, non-exclusive, non-transferable, revocable license to download, access, use, modify, and develop derivative works based on this software, subject to the terms and conditions of this license.
+
+This license is granted exclusively for personal, non-commercial purposes.
+
+## 2. Permitted Uses
+
+Individuals are permitted to:
+
+- Download and use the original software for personal purposes.
+- View, study, and inspect the source code.
+- Modify, adapt, and improve the source code.
+- Develop derivative works and extensions based on the software.
+- Run and use modified versions in private environments.
+- Retain private copies of original and modified versions.
+
+## 3. Prohibited Commercial Use
+
+Any commercial use of the software, including its original version, modified versions, derivative works, or improved versions, is strictly prohibited without prior written permission from the copyright holder.
+
+Prohibited activities include, but are not limited to:
+
+- Selling or reselling the software or any derivative version.
+- Charging fees for access to or use of the software.
+- Offering the software as a paid service or subscription.
+- Incorporating the software into commercial products or services.
+- Using the software or derivative works for commercial profit or financial gain.
+
+## 4. Prohibition of Redistribution
+
+Without prior written authorization from the copyright holder, no person or entity may redistribute, publish, share, transfer, sublicense, or otherwise make the software available to any third party.
+
+This restriction applies to, but is not limited to:
+
+- The original, unmodified software.
+- Modified versions of the software.
+- Derivative works and secondary developments.
+- Improved, optimized, or enhanced versions.
+- Repackaged, renamed, or restructured versions.
+- Any other work substantially based on the original source code.
+
+This prohibition applies regardless of whether the redistribution is free of charge or for a fee, and regardless of whether the original copyright notices or author attribution are retained.
+
+## 5. No Circumvention
+
+Users may not circumvent the restrictions of this license by renaming, repackaging, restructuring, modifying, or otherwise transforming the software or its derivative works.
+
+## 6. Ownership and Intellectual Property
+
+All copyrights and other intellectual property rights in the original software remain with the copyright holder or their respective owners.
+
+This license does not transfer ownership of the software or any intellectual property rights to the user.
+
+Any rights not expressly granted under this license are reserved by the copyright holder.
+
+## 7. Exceptions and Additional Permissions
+
+Any use, redistribution, publication, or commercial activity outside the scope of this license requires prior written authorization from the copyright holder.
+
+The copyright holder reserves the right to grant additional permissions or separate commercial licenses at their discretion.
+
+## 8. Termination
+
+Any violation of the terms of this license automatically terminates the permissions granted to the violating user, to the extent permitted by applicable law.
+
+Upon termination, the user must cease all activities that are no longer authorized under this license.
+
+## 9. Disclaimer of Warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE, TO THE EXTENT PERMITTED BY APPLICABLE LAW.
+
+## 10. Acceptance
+
+By downloading, accessing, using, modifying, or developing derivative works based on this software, you acknowledge that you have read, understood, and agreed to the terms of this license.
